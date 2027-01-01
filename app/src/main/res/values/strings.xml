@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ResiKu</string>
+
+    <!-- Status utama paket -->
+    <string name="st0">Resi dibuat</string>
+    <string name="st1">Diambil kurir</string>
+    <string name="st2">Di jalan</string>
+    <string name="st3">Sampai di kotamu</string>
+    <string name="st4">Lagi diantar ke rumahmu</string>
+    <string name="st5">Diterima</string>
+    <string name="st_fail">Ada masalah pengiriman</string>
+    <string name="st_none">Belum ada kabar</string>
+
+    <!-- Tahap jalur -->
+    <string name="tahap0">Resi dibuat</string>
+    <string name="tahap1">Diambil kurir</string>
+    <string name="tahap2">Di jalan</string>
+    <string name="tahap3">Sampai di kotamu</string>
+    <string name="tahap4">Lagi diantar</string>
+    <string name="tahap5">Diterima</string>
+    <string name="tahap_masalah">Masalah</string>
+
+    <!-- Umum -->
+    <string name="judul_kosong">Belum ada resi</string>
+    <string name="sub_kosong">Tempel nomor resi di bawah buat mulai lacak</string>
+    <string name="nomor_resi">Nomor resi</string>
+    <string name="tempel">Tempel</string>
+    <string name="cek">Cek</string>
+    <string name="cek_sekarang">Cek sekarang</string>
+    <string name="salin">Salin</string>
+    <string name="situs">Situs</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="setelan">Setelan</string>
+    <string name="kembali">Kembali</string>
+    <string name="ubah">Ubah</string>
+    <string name="tutup">Tutup</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    <string name="hapus">Hapus</string>
+    <string name="selesai_paket">Selesai, %1$d paket</string>
+    <string name="dicek">Dicek %1$s</string>
+    <string name="dicek_tgl">Dicek %1$s</string>
+    <string name="rumah">Rumah</string>
+    <string name="asal">Asal</string>
+    <string name="lainnya">Lainnya</string>
+    <string name="hari_ini_timeline">Hari ini</string>
+    <string name="tujuan">Diterima</string>
+    <string name="hari_ini">Hari ini</string>
+    <string name="kemarin">Kemarin</string>
+    <string name="sedang_cek">Mengecek…</string>
+    <string name="belum_dicek">Belum dicek</string>
+    <string name="resi_baru">Resi ditambahkan, lagi dicek…</string>
+    <string name="resi_duplikat">Resi itu sudah ada di daftar</string>
+    <string name="resi_tidak_valid">Nomor resi harus 6–40 huruf, angka, atau tanda hubung (-)</string>
+    <string name="disalin">Nomor resi disalin</string>
+    <string name="terhapus">%1$s dihapus</string>
+    <string name="sudah_terbaru">Sudah yang terbaru</string>
+    <string name="belum_ada_resi">Belum ada resi buat dicek</string>
+    <string name="gagal_jaringan">Tidak bisa menghubungi server. Cek koneksi atau alamat server di Setelan.</string>
+    <string name="belum_diatur">Alamat server belum diatur. Isi di Setelan.</string>
+    <string name="galat_umum">Gagal mengecek: %1$s</string>
+
+    <!-- Dialog ubah resi -->
+    <string name="judul_ubah">Ubah resi</string>
+    <string name="nama_panggilan">Nama panggilan (opsional)</string>
+    <string name="hapus_resi">Hapus resi ini</string>
+    <string name="yakin_hapus">Hapus resi %1$s?</string>
+    <string name="ya_hapus">Hapus</string>
+    <string name="bagikan_teks">Lacak %1$s %2$s di cekresi.com: %3$s</string>
+    <string name="url_cekresi">https://cekresi.com/?noresi=</string>
+
+    <!-- Setelan -->
+    <string name="judul_setelan">Setelan</string>
+    <string name="server">Server</string>
+    <string name="server_alamat">Alamat server pelacak</string>
+    <string name="server_bantuan">Alamat Worker scraper milikmu, misalnya https://resiku.namamu.workers.dev. Aplikasi ambil data lewat server ini, jadi kalau kurir ganti situs cukup perbarui Worker.</string>
+    <string name="server_tes">Tes sambungan</string>
+    <string name="server_ok">Tersambung. Server ResiKu siap.</string>
+    <string name="server_simpan">Alamat server disimpan</string>
+    <string name="server_kosong">Alamat server belum diisi</string>
+    <string name="tampilan">Tampilan</string>
+    <string name="tema">Tema</string>
+    <string name="tema_hp">Ikuti HP</string>
+    <string name="tema_terang">Terang</string>
+    <string name="tema_gelap">Gelap</string>
+    <string name="tentang">Tentang</string>
+    <string name="tentang_teks">ResiKu versi %1$s\n\nData resi diambil dari cekresi.com lewat server Worker milikmu. ResiKu cuma alat bantu, bukan aplikasi resmi kurir. Kalau ada yang tidak cocok, cek langsung di situs kurir.</string>
+    <string name="data">Data</string>
+    <string name="hapus_selesai">Hapus resi yang sudah selesai</string>
+    <string name="hapus_selesai_yakin">Hapus semua resi yang sudah diterima?</string>
+
+    <!-- Widget -->
+    <string name="widget_nama_42">ResiKu 4×2</string>
+    <string name="widget_nama_41">ResiKu 4×1</string>
+    <string name="widget_nama_22">ResiKu 2×2</string>
+    <string name="widget_desc_42">Satu paket utama dan dua paket lain yang masih jalan.</string>
+    <string name="widget_desc_41">Satu paket utama, ringkas.</string>
+    <string name="widget_desc_22">Satu paket utama dalam kotak kecil.</string>
+    <string name="widget_kosong">Belum ada resi. Buka ResiKu buat menambah.</string>
+    <string name="widget_ulang">Ulang</string>
+    <string name="widget_buka">Buka</string>
+
+    <!-- Cari & saring -->
+    <string name="cari_resi">Cari nama, resi, atau kurir</string>
+    <string name="filter_semua">Semua</string>
+    <string name="filter_aktif">Aktif</string>
+    <string name="filter_diterima">Diterima</string>
+    <string name="filter_masalah">Masalah</string>
+    <string name="tidak_cocok">Tidak ada resi yang cocok</string>
+    <string name="menyegarkan">Mengecek ulang…</string>
+    <string name="cek_semua">Cek ulang semua</string>
+
+    <!-- Notifikasi -->
+    <string name="notif_kanal">Status paket</string>
+    <string name="notif_judul">Notifikasi</string>
+    <string name="notif_status">Beritahu kalau status paket berubah</string>
+    <string name="notif_bantuan">Paket aktif dicek otomatis tiap ±15 menit walau aplikasi tidak dibuka. Notifikasi muncul kalau statusnya berubah.</string>
+    <string name="notif_judul_baris">%1$s: %2$s</string>
+    <string name="widget_judul">Widget beranda</string>
+    <string name="widget_bantuan">Tekan lama layar utama → Widget → ResiKu untuk menambah. Tekan ukuran di bawah untuk melihat tampilan widget.</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rk_win">#0e1416</color>
+    <color name="rk_surf">#1b2022</color>
+    <color name="rk_surf2">#2b3133</color>
+    <color name="rk_text">#e2e9ec</color>
+    <color name="rk_text2">#b8cacf</color>
+    <color name="rk_dim">#7d8e94</color>
+    <color name="rk_line">#39494e</color>
+    <color name="rk_pri">#87d1e7</color>
+    <color name="rk_onpri">#002a33</color>
+    <color name="rk_pridim">#076274</color>
+    <color name="rk_pric">#004957</color>
+    <color name="rk_onpric">#adecff</color>
+    <color name="rk_err">#feaca1</color>
+</resources>

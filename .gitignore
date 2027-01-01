@@ -1,0 +1,19 @@
+# rahasia dan data pribadi
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+keystore.properties
+resi-asli*
+
+# hasil build
+build/
+.gradle/
+local.properties
+node_modules/
+.vercel/
+.wrangler/
+**/.wrangler/
+.idea/
+shoot/

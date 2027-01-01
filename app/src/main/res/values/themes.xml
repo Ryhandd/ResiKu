@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ResiKu" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/rk_win</item>
+        <item name="android:colorBackground">@color/rk_win</item>
+        <item name="android:colorPrimary">@color/rk_pri</item>
+        <item name="android:colorAccent">@color/rk_pri</item>
+        <item name="android:textColorPrimary">@color/rk_text</item>
+        <item name="android:textColorSecondary">@color/rk_text2</item>
+        <item name="android:textColorHint">@color/rk_dim</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.ResiKu.Splash">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+    </style>
+</resources>
